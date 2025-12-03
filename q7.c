@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-// Recursive function to check palindrome
+
 int palindrome(char str[], int start, int end) {
     if(start >= end) //base case
         return 1;
@@ -24,3 +24,4 @@ int main() {
 
     return 0;
 }
+
